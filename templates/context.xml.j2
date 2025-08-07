@@ -1,0 +1,10 @@
+<Context privileged="true">
+  {% if manager_comment %}
+  <!-- <Valve className="org.apache.catalina.valves.RemoteAddrValve"
+         allow="127\.\d+\.\d+\.\d+|::1" /> -->
+  {% else %}
+  <Valve className="org.apache.catalina.valves.RemoteAddrValve"
+         allow="127\.\d+\.\d+\.\d+|::1" />
+  {% endif %}
+</Context>
+
